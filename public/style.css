@@ -1,0 +1,622 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #172033;
+    background: #ffffff;
+    line-height: 1.5;
+}
+
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+/* ================= HEADER ================= */
+
+.header {
+    height: 82px;
+    background: white;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+
+.header-content {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.logo {
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+
+.logo span {
+    display: block;
+    font-size: 8px;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+
+.navigation {
+    display: flex;
+    gap: 28px;
+}
+
+
+.navigation a {
+    text-decoration: none;
+    color: #172033;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+
+.navigation a:hover {
+    opacity: 0.6;
+}
+
+
+.account-button,
+.primary-button {
+    border: none;
+    padding: 13px 22px;
+    border-radius: 4px;
+    background: #172033;
+    color: white;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+
+.account-button:hover,
+.primary-button:hover {
+    opacity: 0.85;
+}
+
+
+/* ================= HERO ================= */
+
+.hero {
+    min-height: 560px;
+    background:
+        linear-gradient(
+            90deg,
+            #eef2f6,
+            #f8fafc
+        );
+    display: flex;
+    align-items: center;
+}
+
+
+.hero-text {
+    max-width: 760px;
+}
+
+
+.eyebrow {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+
+.hero h1 {
+    font-size: 58px;
+    line-height: 1.08;
+    margin-bottom: 25px;
+}
+
+
+.hero-description {
+    max-width: 650px;
+    font-size: 18px;
+    color: #5d6878;
+    margin-bottom: 30px;
+}
+
+
+.hero-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+
+.secondary-button {
+    padding: 13px 22px;
+    border: 1px solid #172033;
+    background: transparent;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+
+/* ================= TICKER ================= */
+
+.market-ticker {
+    height: 62px;
+    background: #111827;
+    color: white;
+    display: flex;
+    overflow: hidden;
+}
+
+
+.ticker-label {
+    min-width: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    background: #0b1220;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    z-index: 5;
+}
+
+
+.live-dot {
+    width: 8px;
+    height: 8px;
+    background: #22c55e;
+    border-radius: 50%;
+    animation: pulse 1.5s infinite;
+}
+
+
+@keyframes pulse {
+
+    0% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.3;
+    }
+
+    100% {
+        opacity: 1;
+    }
+
+}
+
+
+.ticker-window {
+    flex: 1;
+    overflow: hidden;
+}
+
+
+.ticker-track {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    width: max-content;
+
+    animation:
+        tickerMove
+        35s
+        linear
+        infinite;
+}
+
+
+.ticker-track:hover {
+    animation-play-state: paused;
+}
+
+
+.ticker-item {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 0 30px;
+    border-right: 1px solid #374151;
+}
+
+
+.ticker-symbol {
+    font-size: 14px;
+    font-weight: 800;
+}
+
+
+.ticker-name {
+    color: #9ca3af;
+    font-size: 11px;
+}
+
+
+.ticker-price {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+.ticker-change {
+    font-size: 13px;
+    font-weight: 700;
+}
+
+
+.positive {
+    color: #22c55e;
+}
+
+
+.negative {
+    color: #ef4444;
+}
+
+
+@keyframes tickerMove {
+
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+
+}
+
+
+/* ================= SERVICES ================= */
+
+.services {
+    padding: 110px 0;
+}
+
+
+.section-heading {
+    max-width: 700px;
+    margin-bottom: 50px;
+}
+
+
+.section-heading h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+
+.section-heading > p:last-child {
+    color: #697586;
+}
+
+
+.service-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(3, 1fr);
+    gap: 25px;
+}
+
+
+.service-card {
+    padding: 35px;
+    border: 1px solid #e5e7eb;
+    min-height: 270px;
+    transition: 0.25s;
+}
+
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow:
+        0 15px 35px
+        rgba(0, 0, 0, 0.07);
+}
+
+
+.service-number {
+    font-size: 12px;
+    color: #8993a2;
+    margin-bottom: 35px;
+}
+
+
+.service-card h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+
+.service-card p {
+    color: #697586;
+    margin-bottom: 25px;
+}
+
+
+.service-card a {
+    color: #172033;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+
+/* ================= MARKET ================= */
+
+.market-section {
+    padding: 110px 0;
+    background: #f5f7fa;
+}
+
+
+.market-status {
+    margin-bottom: 25px;
+    font-size: 14px;
+    color: #697586;
+}
+
+
+.market-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(3, 1fr);
+    gap: 20px;
+}
+
+
+.market-card {
+    background: white;
+    padding: 25px;
+    border: 1px solid #e5e7eb;
+}
+
+
+.market-card-top {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+
+.market-symbol {
+    font-size: 18px;
+    font-weight: 800;
+}
+
+
+.market-name {
+    font-size: 12px;
+    color: #7b8492;
+}
+
+
+.market-price {
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+
+.market-change {
+    font-size: 14px;
+    font-weight: 700;
+}
+
+
+/* ================= RESEARCH ================= */
+
+.research {
+    padding: 110px 0;
+}
+
+
+.research-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(3, 1fr);
+    gap: 25px;
+}
+
+
+.research-card {
+    border: 1px solid #e5e7eb;
+}
+
+
+.research-image {
+    height: 180px;
+    background: #dfe4ea;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: #4b5563;
+}
+
+
+.research-content {
+    padding: 25px;
+}
+
+
+.research-content small {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    font-weight: 700;
+}
+
+
+.research-content h3 {
+    margin: 12px 0 20px;
+    font-size: 20px;
+}
+
+
+.research-content a {
+    text-decoration: none;
+    color: #172033;
+    font-weight: 700;
+}
+
+
+/* ================= CTA ================= */
+
+.cta {
+    padding: 110px 0;
+    text-align: center;
+    background: #eef2f6;
+}
+
+
+.cta h2 {
+    max-width: 700px;
+    margin: auto;
+    font-size: 42px;
+    line-height: 1.15;
+}
+
+
+.cta p:not(.eyebrow) {
+    color: #697586;
+    margin: 20px 0 30px;
+}
+
+
+/* ================= FOOTER ================= */
+
+.footer {
+    padding: 70px 0 30px;
+    background: #111827;
+    color: white;
+}
+
+
+.footer-grid {
+    display: grid;
+    grid-template-columns:
+        2fr 1fr 1fr 1fr;
+    gap: 50px;
+}
+
+
+.footer-logo {
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+
+.footer p {
+    color: #aeb6c2;
+    margin-bottom: 8px;
+}
+
+
+.footer h4 {
+    margin-bottom: 20px;
+}
+
+
+.footer a {
+    display: block;
+    text-decoration: none;
+    color: #aeb6c2;
+    margin-bottom: 10px;
+}
+
+
+.copyright {
+    margin-top: 60px;
+    padding-top: 25px;
+    border-top: 1px solid #374151;
+    color: #8f99a7;
+    font-size: 12px;
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 900px) {
+
+    .navigation {
+        display: none;
+    }
+
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+
+    .service-grid,
+    .market-grid,
+    .research-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .account-button {
+        display: none;
+    }
+
+
+    .hero {
+        min-height: 500px;
+    }
+
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+
+    .ticker-label {
+        min-width: 110px;
+        font-size: 10px;
+    }
+
+
+    .ticker-item {
+        padding: 0 20px;
+    }
+
+
+    .ticker-name {
+        display: none;
+    }
+
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+}

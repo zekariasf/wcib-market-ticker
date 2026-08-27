@@ -1,0 +1,58 @@
+{
+    "market": "ESX",
+    "status": "OPEN",
+    "updatedAt": "2026-08-27T10:00:00+03:00",
+
+    "securities": [
+
+        {
+            "symbol": "WGBX",
+            "name": "Wegagen Bank S.C.",
+            "lastPrice": 1366.28,
+            "change": 9.00
+        },
+
+        {
+            "symbol": "AWAB",
+            "name": "Awash Bank S.C.",
+            "lastPrice": 2457.37,
+            "change": 1.62
+        },
+
+        {
+            "symbol": "ABAYB",
+            "name": "Abay Bank S.C.",
+            "lastPrice": 1325.00,
+            "change": 0.04
+        },
+
+        {
+            "symbol": "GDAB",
+            "name": "Gadaa Bank S.C.",
+            "lastPrice": 1294.38,
+            "change": -1.12
+        },
+
+        {
+            "symbol": "TELE",
+            "name": "Ethio Telecom S.C.",
+            "lastPrice": 438.61,
+            "change": -2.47
+        },
+
+        {
+            "symbol": "BOAX",
+            "name": "Bank of Abyssinia S.C.",
+            "lastPrice": 1716.05,
+            "change": -0.31
+        },
+
+        {
+            "symbol": "IBMM",
+            "name": "IBMM",
+            "lastPrice": 16.3724,
+            "change": 25.94
+        }
+
+    ]
+}
